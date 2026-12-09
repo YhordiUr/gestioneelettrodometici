@@ -14,6 +14,13 @@ public class Elettrodomestico {
         this.mesi_garanzia = mesi_garanzia;
     }
 
+    public Elettrodomestico(Elettrodomestico o) {
+        this.marca = o.marca;
+        this.modello = o.modello;
+        this.prezzo = o.prezzo;
+        this.mesi_garanzia = o.mesi_garanzia;
+    }
+
     public String getMarca() {
         return marca;
     }
@@ -44,6 +51,12 @@ public class Elettrodomestico {
 
     public void setMesi_garanzia(int mesi_garanzia) {
         this.mesi_garanzia = mesi_garanzia;
+    }
+
+
+    @Override
+    public String toString() {
+        return marca + " " + modello + " " + prezzo+ " " + mesi_garanzia;
     }
 
 }
